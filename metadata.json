@@ -1,0 +1,6 @@
+{
+  "name": "Retail & E-Commerce AI Data Analytics Advisor",
+  "description": "An AI-powered retail and e-commerce analytics advisor that profiles CSV/Excel datasets, detects data quality issues, builds dynamic interactive visualizations, and generates tailored machine learning and business intelligence recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
